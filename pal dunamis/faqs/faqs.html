@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css"> 
+    <title>PAL-DUNAMIS DRIVING SCHOOL</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./faqs.css">
+    
+</head>
+<body>
+    <nav>
+        <div class="container nav_container">
+            <a href="../index.html" class="nav_logo"><strong>PAL-DUNAMIS DRIVING SCHOOL</strong></a>
+            <div class="nav_content">
+              <menu class="nav_menu">
+                    <a href="../index.html">HOME</a>
+                    <a href="../about/about.html">ABOUT US</a>
+                    <a href="../gallery/gallery.html" >GALLERY</a>
+                    <a href="../programs/programs.html ">PROGRAMS</a>
+                    <a href="./faq.html" class="active">FAQS</a>
+                    <a href="../contact/contact.html ">CONTACT Us</a>
+                </menu>
+                <button class="theme_btn"><i class="uil uil-moon"></i></button>
+                <button class="nav_menu-open"><i class="uil uil-bars"></i></i></button>
+                <button class="nav_menu-close"><i class="uil uil-multiply"></i></button>
+            </div>
+        </div > 
+    </nav>
+
+<header class="page_header">
+    <div class="page_header-content">
+        <h2 class="test">FREQUENTLY ASKED QUESTION</h2>
+        <p class="testing">a brief details about how to know everything about Pal-dunamis.</p>
+</header>
+
+    <menu class="container faqs">
+        <article class="faq">
+            <div class="faq-head">
+                <h5> will you arrange for my driver's licence for me? </h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p>yes (if you give the go ahead.) we start processing your licence right from the day we present your training participation certificate that if you give the go ahead. </p>
+
+        </article>
+        <article class="faq">
+            <div class="faq-head">
+                <h5> will i be taught how to drive manuel and automatic cars </h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p>Yes, you will be taught how to drive both automatic and manuel cars. </p>
+
+        </article>
+
+        <article class="faq">
+            <div class="faq-head">
+                <h5> what the validation of the certificate giving</h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p>The certificate last for the period off 6 month. </p>
+        </article>
+        <article class="faq">
+            <div class="faq-head">
+                <h5> what the validation of the certificate givi
+                    ng</h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p>The certificate last for the period off 6 month. </p>
+        </article>
+        <article class="faq">
+            <div class="faq-head">
+                <h5> what the validation of the certificate giving</h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p>The certificate last for the period off 6 month. </p>
+        </article>
+        <article class="faq">
+            <div class="faq-head">
+                <h5>
+
+                </h5>
+                <i class="uil uil-angle-down"></i>
+            </div>
+            <p>The certificate last for the period off 6 month. </p>
+        </article>
+
+        <a href="mailto:pal-dunamis@gmail.com" class="btn primary" target="-blank">Have more Questions? ask directly</a>
+
+    </menu>
+
+    <footer>
+    
+    <div class="container footer_container">
+        <menu class="footer_menu">
+            <a href="#">Privacy</a>
+            <a href="#">Terms and Conditions</a>
+            <a href="#">Other interest</a>
+        </menu>
+        <menu class="footer_social">
+            <a href="#" target="_blank"><i class="uil uil-facebook"></i></a>
+            <a href="#" target="_blank"><i class="uil uil-twitter"></i></a>
+            <a href="#" target="_blank"><i class="uil uil-instagram"></i></a>
+        </menu>
+    </div>
+     
+    <small>
+        &copy; 2026 Pal-dunamis Driving School. All rights reserved.
+    </small>
+    <menu class>
+
+    </menu>
+</footer>
+
+
+
+
+    
+</body>
+
+<script>
+    const faqs = document.querySelectorAll('.faq')
+    faqs.forEach(faq => {
+        faq.addEventListener('click', () =>{
+            faq.classlist.toggle('show')
+            if(faq.classlist.contains('show')) {
+                faq.querySelector(i).classname = 'uil-uil-angle-up'
+            } else (
+                faq.querySelector('i').classname = "uil-angle-up"
+            )
+        }) 
+    });
+
+</script>
+<script src="main.js"></script>
+</html>

@@ -1,0 +1,66 @@
+.page_header {
+    background: url(../asset/CEO.jpeg) center center/cover
+}
+
+
+
+
+
+.faqs {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 80%;
+    margin-top: 7rem;
+}
+
+.faq {
+    background: var(--color-gray-100);
+    width: 100%;
+    cursor: pointer;
+    align-self: flex-start;
+    border-radius: var(--radius-3);
+    transition: var(transition);
+}
+
+.faq-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+
+.faq-head i {
+    font-size: 1.6rem;
+}
+
+.faq p {
+padding: 1rem 2rem;
+border-top: 2px solid var(--color-gray-50);
+}
+
+.faq.show {
+    background: var(--color-gray-100);
+}
+
+.faq.show h5 {
+    color: var(--color-gray-100);
+}
+
+.faq.show p{
+    display: block;
+}
+
+.faqs a{
+    align-self: center;
+    margin-top: 1rem;
+}
+
+
+
+@media screen and (max-width: 600px) {
+    .faqs {
+        width: var(--container-w-md);
+        margin: 4rem;
+    }
+}

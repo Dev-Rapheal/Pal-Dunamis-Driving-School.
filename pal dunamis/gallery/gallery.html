@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PAL-DUNAMIS DRIVING SCHOOL</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./gallery.css">
+</head>
+<body>
+       <nav>
+        <div class="container nav_container">
+            <a href="./index.html" class="nav_logo"><strong>PAL-DUNAMIS DRIVING SCHOOL</strong></a>
+            <div class="nav_content">
+                <menu class="nav_menu">
+                    <a href="../index.html">HOME</a>
+                    <a href="../about/about.html">ABOUT US</a>
+                    <a href="./gallery.html" class="active">GALLERY</a>
+                    <a href="../programs/programs.html ">PROGRAMS</a>
+                    <a href="../faqs/faqs.html">FAQS</a>
+                    <a href="../contact/contact.html ">CONTACT Us</a>
+                </menu>
+                <button class="theme_btn"><i class="uil uil-moon"></i></button>
+                <button class="nav_menu-open"><i class="uil uil-bars"></i></i></button>
+                <button class="nav_menu-close"><i class="uil uil-multiply"></i></button>
+            </div>
+        </div > 
+    </nav>
+
+   
+
+
+    <section class="gallery">
+      <div class="container gallery_container">
+        <menu class="gallery_filters">
+          <button data-filter="all">All</button>
+          <button data-filter=".category-a">All Student</button>
+          <button data-filter=".category-b">practical session</button>
+          <button data-filter=".category-c">Theories session</button>
+        </menu>
+        <ul class="gallery-images">
+          <li class="mix category-a" data-order="1"><img src="../asset/11.png" alt=""></li>
+          <li class="mix category-b" data-order="2"><img src="../asset/advance.jpeg" alt=""></li>
+          <li class="mix category-c" data-order="3"><img src="../asset/CEO.jpeg" alt=""></li>
+          <li class="mix category-a" data-order="4"><img src="../asset/download (1).webp" alt=""></li>
+          <li class="mix category-a" data-order="5"><img src="../asset/DRIVING 1.jpeg" alt=""></li>
+          <li class="mix category-b" data-order="6"><img src="../asset/DRIVING 2.jpeg" alt=""></li>
+          <li class="mix category-a" data-order="7"><img src="../asset/eniola.jpeg" alt=""></li>
+          <li class="mix category-b" data-order="8"><img src="../asset/DRIVING 2.jpeg" alt= ""></li>
+          <li class="mix category-a" data-order="9"><img src="../asset/practical1.jpeg" alt=""></li>
+          <li class="mix category-c" data-order="10"><img src="../asset/Untitled hf.jpeg" alt=""></li>
+          <li class="mix category-b" data-order="11"><img src="../asset/Untitled hf.jpeg" alt=""></li>
+          <li class="mix category-a" data-order="12"><img src="../asset/Untitled tdyut.jpeg" alt=""></li>
+          <li class="mix category-c" data-order="13"><img src="../asset/Untitled ij.jpeg" alt=""></li>
+          <li class="mix category-b" data-order="14"><img src="../asset/Untitled tdyut.jpeg" alt=""></li>
+          <li class="mix category-a" data-order="15"><img src="../asset/Untitled yfifu.jpeg" alt=""></li>
+          <li class="mix category-c" data-order="16"><img src="../asset/Untitled yfo.jpeg" alt=""></li>
+          <li class="mix category-b" data-order="17"><img src="../asset/Untitled yfo.jpeg" alt=""></li>
+          <li class="mix category-a" data-order="18"><img src="../asset/Untitledjkinb.jpeg" alt=""></li>
+          <li class="mix category-c" data-order="19"><img src="../asset/Untitled.jpeg" alt=""></li>
+          <li class="mix category-b" data-order="20"><img src="../asset/practical1.jpeg" alt=""></li>
+          <li class="mix category-a" data-order="21"><img src="../asset/CEO.jpeg" alt=""></li>
+        </ul>
+      </div>
+
+    </section>
+
+  <footer>
+    
+    <div class="container footer_container">
+        <menu class="footer_menu">
+            <a href="#">Privacy</a>
+            <a href="#">Terms and Conditions</a>
+            <a href="#">Other interest</a>
+        </menu>
+        <menu class="footer_social">
+            <a href="#" target="_blank"><i class="uil uil-facebook"></i></a>
+            <a href="#" target="_blank"><i class="uil uil-twitter"></i></a>
+            <a href="#" target="_blank"><i class="uil uil-instagram"></i></a>
+        </menu>
+    </div>
+     
+    <small>
+        &copy; 2026 Pal-dunamis Driving School. All rights reserved.
+    </small>
+    <menu class>
+
+    </menu>
+  </footer>
+
+    
+
+    <script>
+      const containerEl = document.querySelector('.gallery_images')
+      var mixer = mixitup(containerEl, {
+          selectors: {
+           target: '.mix'
+          }, 
+          animation: {
+            duration: 300
+          }
+        });
+    </script> 
+  </body>
+
+  <script src="main.js"></script>
+</html>
